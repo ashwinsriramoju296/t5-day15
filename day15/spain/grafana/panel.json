@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "type": "stat",
+  "title": "Spain Madrid NO2 (ug/m3)",
+  "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0},
+  "targets": [{"refId": "A", "datasource": "Infinity", "query": "no2_madrid"}],
+  "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 25}]}, "unit": "ug/m3"}}
+}
