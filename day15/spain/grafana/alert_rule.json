@@ -1,0 +1,16 @@
+{
+  "uid": "day15-spain-no2",
+  "folder_uid": "REPLACE_WITH_FOLDER_UID",
+  "rule_group": "day15-spain",
+  "title": "Spain Madrid NO2 > 25 ug/m3",
+  "condition": "C",
+  "for_duration": "5m",
+  "no_data_state": "NoData",
+  "exec_err_state": "Error",
+  "data": [
+    {"refId": "A", "queryType": "", "relativeTimeRange": {"from": 300, "to": 0}, "datasourceUid": "REPLACE_DS", "model": {"expr": "no2_madrid > 25"}},
+    {"refId": "C", "type": "classic_conditions", "datasourceUid": "__expr__", "model": {"conditions": [{"evaluator": {"params": [25], "type": "gt"}, "operator": {"type": "and"}, "query": {"params": ["A"]}, "reducer": {"params": [], "type": "last"}, "type": "query"}]}}
+  ],
+  "labels": {"country": "Spain", "industry": "24 Automotive / EV", "track": "5", "day": "15"},
+  "annotations": {"summary": "Madrid NO2 above WHO 24h guideline", "reading": "30.1 ug/m3 at 2027-01-01T08:00", "threshold": "25.0 ug/m3"}
+}
