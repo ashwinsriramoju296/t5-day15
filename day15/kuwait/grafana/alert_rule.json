@@ -1,0 +1,16 @@
+{
+  "uid": "day15-kuwait-dust",
+  "folder_uid": "REPLACE_WITH_FOLDER_UID",
+  "rule_group": "day15-kuwait",
+  "title": "Kuwait City dust >= 100 ug/m3",
+  "condition": "C",
+  "for_duration": "5m",
+  "no_data_state": "NoData",
+  "exec_err_state": "Error",
+  "data": [
+    {"refId": "A", "queryType": "", "relativeTimeRange": {"from": 300, "to": 0}, "datasourceUid": "REPLACE_DS", "model": {"expr": "dust_kuwait >= 100"}},
+    {"refId": "C", "type": "classic_conditions", "datasourceUid": "__expr__", "model": {"conditions": [{"evaluator": {"params": [100], "type": "gte"}, "operator": {"type": "and"}, "query": {"params": ["A"]}, "reducer": {"params": [], "type": "last"}, "type": "query"}]}}
+  ],
+  "labels": {"country": "Kuwait", "industry": "1 Oil", "track": "5", "day": "15"},
+  "annotations": {"summary": "Kuwait City dust above outdoor ops limit", "reading": "364.0 ug/m3 at 2027-01-01T10:00", "threshold": "100.0 ug/m3"}
+}
