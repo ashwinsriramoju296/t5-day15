@@ -1,0 +1,16 @@
+{
+  "uid": "day15-netherlands-wind",
+  "folder_uid": "REPLACE_WITH_FOLDER_UID",
+  "rule_group": "day15-netherlands",
+  "title": "Netherlands Amsterdam wind >= 20 km/h",
+  "condition": "C",
+  "for_duration": "5m",
+  "no_data_state": "NoData",
+  "exec_err_state": "Error",
+  "data": [
+    {"refId": "A", "queryType": "", "relativeTimeRange": {"from": 300, "to": 0}, "datasourceUid": "REPLACE_DS", "model": {"expr": "wind_speed_10m_amsterdam >= 20"}},
+    {"refId": "C", "type": "classic_conditions", "datasourceUid": "__expr__", "model": {"conditions": [{"evaluator": {"params": [20], "type": "gte"}, "operator": {"type": "and"}, "query": {"params": ["A"]}, "reducer": {"params": [], "type": "last"}, "type": "query"}]}}
+  ],
+  "labels": {"country": "Netherlands", "industry": "31 UAV / Drone / Robotics", "track": "5", "day": "15"},
+  "annotations": {"summary": "Amsterdam wind above UAV limit", "reading": "23.8 km/h at 2027-01-01T08:15", "threshold": "20.0 km/h"}
+}
