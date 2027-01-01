@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "type": "stat",
+  "title": "Netherlands Amsterdam wind speed (km/h)",
+  "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0},
+  "targets": [{"refId": "A", "datasource": "Infinity", "query": "wind_speed_10m_amsterdam"}],
+  "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 20}]}, "unit": "km/h"}}
+}
